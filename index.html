@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogo da Velha — Factory & Modules</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="header">
+    <h1>Jogo da Velha</h1>
+    <p>Funções de Fábrica e Padrão de Módulos (IIFE)</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="players">
+        <div class="player-input">
+          <label for="player1">Jogador 1 (X):</label>
+          <input type="text" id="player1" placeholder="Nome do Jogador 1" />
+        </div>
+        <div class="player-input">
+          <label for="player2">Jogador 2 (O):</label>
+          <input type="text" id="player2" placeholder="Nome do Jogador 2" />
+        </div>
+      </div>
+
+      <div class="buttons">
+        <button id="startBtn">Iniciar jogo</button>
+        <button id="resetBtn">Reiniciar</button>
+      </div>
+
+      <div id="status" class="status">Preencha os nomes e clique em Iniciar.</div>
+    </section>
+
+    <section class="board" id="board" aria-label="Tabuleiro do jogo" role="grid">
+      <!-- 9 células geradas dinamicamente pelo DisplayController -->
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2025 Jogo da Velha — Factory & Modules</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
